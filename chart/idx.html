@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chart All-in-One · Saham Indonesia (IDX)</title>
+<meta name="description" content="Chart All-in-One Saham Indonesia (IDX) · Daftar Pustaka · Analisis Teknikal">
+<style>html,body{margin:0;padding:0;background:#f4f5f7}#loading{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:28px 16px;color:#4b5a63;text-align:center}#loading a{color:#0f7f78}</style>
+</head>
+<body>
+<div id="root"><div id="loading">Memuat data Saham Indonesia (IDX)… · <a href="../index.html">Beranda</a></div></div>
+<script>
+(async function(){
+  const M = "idx";
+  try {
+    const res = await fetch("../data/markets/" + M + ".json", { cache: "no-cache" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const mk = await res.json();
+    const W = window;
+    W.__MARKET = M;
+    W.__RAW = mk.assets;
+    W.__TFTZ = mk.tz || {};
+    W.__LOGO = mk.logos || {};
+    W.__SLUG = mk.slugs || {};
+    W.__TFENC = {};
+    const first = mk.assets[0];
+    if (first) {
+      try {
+        const r2 = await fetch("../data/ohlcv/" + M + "/" + encodeURIComponent(W.__SLUG[first.sym] || first.slug) + ".json");
+        if (r2.ok) { const j = await r2.json(); W.__TFENC[first.sym] = j.tf || {}; if (j.tz) W.__TFTZ[first.sym] = j.tz; }
+      } catch (e) {}
+    }
+    await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "../assets/chart-" + M + ".js"; s.onload = ok; s.onerror = bad; document.body.appendChild(s); });
+  } catch (e) {
+    document.getElementById("root").innerHTML = '<div id="loading">Gagal memuat data: ' + String(e) + ' · <a href="../index.html">Beranda</a></div>';
+  }
+})();
+</script>
+</body>
+</html>
