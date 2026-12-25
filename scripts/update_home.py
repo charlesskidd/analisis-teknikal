@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Perbarui data/home.json: jumlah aset, hitungan verdict, dan tanggal data."""
+"""Perbarui data/home.json: jumlah aset, hitungan verdict, dan tanggal data.
+
+Juga menjalankan scripts/pages/update_pages.py agar data Screener, Makro, Backtester,
+Kesimpulan Multi-Timeframe, Watchlist, dan carousel Sorotan Aset Bullish ikut terbarui."""
 import json, subprocess, datetime
 from pathlib import Path
 
@@ -13,6 +16,13 @@ def tgl(iso):
     return f"{d.day} {BULAN[d.month - 1]} {d.year}"
 
 def main():
+    # Bab 4 (Screener, Makro, Backtester), Bab 5 (Kesimpulan Multi-Timeframe),
+    # Bab 6 (Watchlist) dan carousel Sorotan Aset Bullish ikut diperbarui setiap hari.
+    try:
+        import subprocess as _sp, sys as _sys
+        _sp.run([_sys.executable, str(SCRIPTS / "pages" / "update_pages.py")], cwd=ROOT, timeout=1500)
+    except Exception as e:
+        print("home: pembaruan halaman bab baru gagal", e)
     hp = SITE / "data" / "home.json"
     home = json.loads(hp.read_text())
     try:

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard Makro & Rotasi Sektor · Daftar Pustaka · Analisis Teknikal</title>
+<meta name="description" content="Dashboard Makro & Rotasi Sektor · Daftar Pustaka · Analisis Teknikal">
+<style>html,body{margin:0;padding:0;background:#ffffff}#loading{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:28px 16px;color:#4b5a63;text-align:center}#loading a{color:#0f7f78}</style>
+</head>
+<body>
+<div id="root"><div id="loading">Memuat Dashboard Makro & Rotasi Sektor… · <a href="index.html">Beranda</a></div></div>
+<script>
+(async function(){
+  try {
+    const res = await fetch("data/pages/makro.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    window.__PAGE_DATA = await res.json();
+    await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "assets/makro.js"; s.onload = ok; s.onerror = bad; document.body.appendChild(s); });
+  } catch (e) {
+    document.getElementById("root").innerHTML = '<div id="loading">Gagal memuat data: ' + String(e) + ' · <a href="index.html">Beranda</a></div>';
+  }
+})();
+</script>
+</body>
+</html>

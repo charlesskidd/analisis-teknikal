@@ -2668,3 +2668,8 @@ react/cjs/react.development.js:
    * LICENSE file in the root directory of this source tree.
    *)
 */
+
+export function __consensusList() {
+  const ex = typeof expandRaw === 'function' ? expandRaw : ((x) => x);
+  return RAW.map((r) => { const a = analyze(ex(r)); const k = a.V.konsensus; return { sym: a.sym ?? (r.sym), v: k.v, vals: k.vals, note: k.note }; });
+}
