@@ -1,0 +1,1716 @@
+{
+"global": [
+{
+"sym": "^JKSE",
+"name": "IHSG",
+"tick": "JKSE",
+"flag": "id",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "^GSPC",
+"name": "S&P 500",
+"tick": "GSPC",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "^NDX",
+"name": "Nasdaq 100",
+"tick": "NDX",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "^DJI",
+"name": "Dow Jones",
+"tick": "DJI",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "^HSI",
+"name": "Hang Seng",
+"tick": "HSI",
+"flag": "hk",
+"cur": "HKD",
+"p": 2
+},
+{
+"sym": "^N225",
+"name": "Nikkei 225",
+"tick": "N225",
+"flag": "jp",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "^FTSE",
+"name": "FTSE 100",
+"tick": "FTSE",
+"flag": "gb",
+"cur": "GBP",
+"p": 2
+},
+{
+"sym": "^GDAXI",
+"name": "DAX",
+"tick": "DAX",
+"flag": "de",
+"cur": "EUR",
+"p": 2
+},
+{
+"sym": "000001.SS",
+"name": "Shanghai",
+"tick": "SSEC",
+"flag": "cn",
+"cur": "CNY",
+"p": 2
+},
+{
+"sym": "^GSPTSE",
+"name": "S&P/TSX",
+"tick": "TSX",
+"flag": "ca",
+"cur": "CAD",
+"p": 2
+},
+{
+"sym": "^AXJO",
+"name": "ASX 200",
+"tick": "AXJO",
+"flag": "au",
+"cur": "AUD",
+"p": 2
+},
+{
+"sym": "^STOXX50E",
+"name": "Euro Stoxx 50",
+"tick": "STOXX50E",
+"flag": "eu",
+"cur": "",
+"p": 2
+},
+{
+"sym": "^KS11",
+"name": "KOSPI",
+"tick": "KS11",
+"flag": "kr",
+"cur": "KRW",
+"p": 2
+},
+{
+"sym": "DX-Y.NYB",
+"name": "DXY",
+"tick": "DXY",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "EURUSD=X",
+"name": "EUR/USD",
+"tick": "EURUSD",
+"flag": "euus",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "JPY=X",
+"name": "USD/JPY",
+"tick": "USDJPY",
+"flag": "jp",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "IDR=X",
+"name": "USD/IDR",
+"tick": "USDIDR",
+"flag": "id",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "GBPUSD=X",
+"name": "GBP/USD",
+"tick": "GBPUSD",
+"flag": "gb",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "GC=F",
+"name": "Emas",
+"tick": "GC",
+"flag": "gold",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "SI=F",
+"name": "Perak",
+"tick": "SI",
+"flag": "silver",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "CL=F",
+"name": "Minyak WTI",
+"tick": "WTI",
+"flag": "oil",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "NG=F",
+"name": "Gas Alam",
+"tick": "NG",
+"flag": "gas",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "BTC-USD",
+"name": "Bitcoin",
+"tick": "BTC",
+"flag": "btc",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ETH-USD",
+"name": "Ethereum",
+"tick": "ETH",
+"flag": "eth",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "SOL-USD",
+"name": "Solana",
+"tick": "SOL",
+"flag": "sol",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "XRP-USD",
+"name": "XRP",
+"tick": "XRP",
+"flag": "xrp",
+"cur": "USD",
+"p": 4
+}
+],
+"us": [
+{
+"sym": "NVDA",
+"name": "NVIDIA",
+"tick": "NVDA",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "AAPL",
+"name": "Apple",
+"tick": "AAPL",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "MSFT",
+"name": "Microsoft",
+"tick": "MSFT",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "AMZN",
+"name": "Amazon",
+"tick": "AMZN",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "GOOGL",
+"name": "Alphabet",
+"tick": "GOOGL",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "META",
+"name": "Meta",
+"tick": "META",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "TSLA",
+"name": "Tesla",
+"tick": "TSLA",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "AVGO",
+"name": "Broadcom",
+"tick": "AVGO",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "BRK-B",
+"name": "Berkshire Hathaway",
+"tick": "BRK-B",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "JPM",
+"name": "JPMorgan Chase",
+"tick": "JPM",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "LLY",
+"name": "Eli Lilly",
+"tick": "LLY",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "V",
+"name": "Visa",
+"tick": "V",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "MA",
+"name": "Mastercard",
+"tick": "MA",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "XOM",
+"name": "ExxonMobil",
+"tick": "XOM",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "WMT",
+"name": "Walmart",
+"tick": "WMT",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ORCL",
+"name": "Oracle",
+"tick": "ORCL",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "NFLX",
+"name": "Netflix",
+"tick": "NFLX",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "AMD",
+"name": "AMD",
+"tick": "AMD",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "MSTR",
+"name": "Strategy (MSTR)",
+"tick": "MSTR",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "PLTR",
+"name": "Palantir",
+"tick": "PLTR",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "COST",
+"name": "Costco",
+"tick": "COST",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "UNH",
+"name": "UnitedHealth",
+"tick": "UNH",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "HD",
+"name": "Home Depot",
+"tick": "HD",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "PG",
+"name": "Procter & Gamble",
+"tick": "PG",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "JNJ",
+"name": "Johnson & Johnson",
+"tick": "JNJ",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "BAC",
+"name": "Bank of America",
+"tick": "BAC",
+"flag": "us",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "CRM",
+"name": "Salesforce",
+"tick": "CRM",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ADBE",
+"name": "Adobe",
+"tick": "ADBE",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "QCOM",
+"name": "Qualcomm",
+"tick": "QCOM",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "INTC",
+"name": "Intel",
+"tick": "INTC",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "MU",
+"name": "Micron",
+"tick": "MU",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "TSM",
+"name": "TSMC",
+"tick": "TSM",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ASML",
+"name": "ASML",
+"tick": "ASML",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ARM",
+"name": "Arm Holdings",
+"tick": "ARM",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "COIN",
+"name": "Coinbase",
+"tick": "COIN",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "PYPL",
+"name": "PayPal",
+"tick": "PYPL",
+"flag": "us",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "DIS",
+"name": "Disney",
+"tick": "DIS",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "KO",
+"name": "Coca-Cola",
+"tick": "KO",
+"flag": "us",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "PEP",
+"name": "PepsiCo",
+"tick": "PEP",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "NKE",
+"name": "Nike",
+"tick": "NKE",
+"flag": "us",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "UBER",
+"name": "Uber",
+"tick": "UBER",
+"flag": "us",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "BA",
+"name": "Boeing",
+"tick": "BA",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "GS",
+"name": "Goldman Sachs",
+"tick": "GS",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "MS",
+"name": "Morgan Stanley",
+"tick": "MS",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "CVX",
+"name": "Chevron",
+"tick": "CVX",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "MRK",
+"name": "Merck",
+"tick": "MRK",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ABBV",
+"name": "AbbVie",
+"tick": "ABBV",
+"flag": "us",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "CSCO",
+"name": "Cisco",
+"tick": "CSCO",
+"flag": "us",
+"cur": "USD",
+"p": 2
+}
+],
+"idx": [
+{
+"sym": "BBCA.JK",
+"name": "BCA",
+"tick": "BBCA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BBRI.JK",
+"name": "BRI",
+"tick": "BBRI",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BMRI.JK",
+"name": "Bank Mandiri",
+"tick": "BMRI",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BBNI.JK",
+"name": "BNI",
+"tick": "BBNI",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BREN.JK",
+"name": "Barito Renewables",
+"tick": "BREN",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "AMMN.JK",
+"name": "Amman Mineral",
+"tick": "AMMN",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "TPIA.JK",
+"name": "Chandra Asri",
+"tick": "TPIA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BYAN.JK",
+"name": "Bayan Resources",
+"tick": "BYAN",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "TLKM.JK",
+"name": "Telkom Indonesia",
+"tick": "TLKM",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ASII.JK",
+"name": "Astra International",
+"tick": "ASII",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ICBP.JK",
+"name": "Indofood CBP",
+"tick": "ICBP",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "INDF.JK",
+"name": "Indofood",
+"tick": "INDF",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "UNVR.JK",
+"name": "Unilever Indonesia",
+"tick": "UNVR",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "UNTR.JK",
+"name": "United Tractors",
+"tick": "UNTR",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ADRO.JK",
+"name": "Alamtri Resources",
+"tick": "ADRO",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "PTBA.JK",
+"name": "Bukit Asam",
+"tick": "PTBA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ITMG.JK",
+"name": "Indo Tambangraya",
+"tick": "ITMG",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ANTM.JK",
+"name": "ANTAM",
+"tick": "ANTM",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "INCO.JK",
+"name": "Vale Indonesia",
+"tick": "INCO",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "MDKA.JK",
+"name": "Merdeka Copper Gold",
+"tick": "MDKA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "MBMA.JK",
+"name": "Merdeka Battery",
+"tick": "MBMA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BRPT.JK",
+"name": "Barito Pacific",
+"tick": "BRPT",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "PGAS.JK",
+"name": "PGN",
+"tick": "PGAS",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "KLBF.JK",
+"name": "Kalbe Farma",
+"tick": "KLBF",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "CPIN.JK",
+"name": "Charoen Pokphand",
+"tick": "CPIN",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "JPFA.JK",
+"name": "Japfa Comfeed",
+"tick": "JPFA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "GOTO.JK",
+"name": "GoTo",
+"tick": "GOTO",
+"flag": "id",
+"cur": "IDR",
+"p": 1
+},
+{
+"sym": "BUKA.JK",
+"name": "Bukalapak",
+"tick": "BUKA",
+"flag": "id",
+"cur": "IDR",
+"p": 1
+},
+{
+"sym": "BRIS.JK",
+"name": "BSI",
+"tick": "BRIS",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ARTO.JK",
+"name": "Bank Jago",
+"tick": "ARTO",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "SMGR.JK",
+"name": "Semen Indonesia",
+"tick": "SMGR",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "INTP.JK",
+"name": "Indocement",
+"tick": "INTP",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "EXCL.JK",
+"name": "XLSMART",
+"tick": "EXCL",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ISAT.JK",
+"name": "Indosat",
+"tick": "ISAT",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "TOWR.JK",
+"name": "Sarana Menara",
+"tick": "TOWR",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "TBIG.JK",
+"name": "Tower Bersama",
+"tick": "TBIG",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "MAPI.JK",
+"name": "Mitra Adiperkasa",
+"tick": "MAPI",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "AMRT.JK",
+"name": "Alfamart",
+"tick": "AMRT",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "ACES.JK",
+"name": "Aces",
+"tick": "ACES",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "PGEO.JK",
+"name": "Pertamina Geothermal",
+"tick": "PGEO",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "CUAN.JK",
+"name": "Petrindo Jaya Kreasi",
+"tick": "CUAN",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "MEDC.JK",
+"name": "Medco Energi",
+"tick": "MEDC",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "AKRA.JK",
+"name": "AKR Corporindo",
+"tick": "AKRA",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "BBTN.JK",
+"name": "BTN",
+"tick": "BBTN",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "GGRM.JK",
+"name": "Gudang Garam",
+"tick": "GGRM",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "HMSP.JK",
+"name": "HM Sampoerna",
+"tick": "HMSP",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "JSMR.JK",
+"name": "Jasa Marga",
+"tick": "JSMR",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+},
+{
+"sym": "MYOR.JK",
+"name": "Mayora Indah",
+"tick": "MYOR",
+"flag": "id",
+"cur": "IDR",
+"p": 0
+}
+],
+"crypto": [
+{
+"sym": "BTC-USD",
+"name": "Bitcoin",
+"tick": "BTC",
+"flag": "coin:BTC",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ETH-USD",
+"name": "Ethereum",
+"tick": "ETH",
+"flag": "coin:ETH",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "SOL-USD",
+"name": "Solana",
+"tick": "SOL",
+"flag": "coin:SOL",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "XRP-USD",
+"name": "XRP",
+"tick": "XRP",
+"flag": "coin:XRP",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "BNB-USD",
+"name": "BNB",
+"tick": "BNB",
+"flag": "coin:BNB",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "DOGE-USD",
+"name": "Dogecoin",
+"tick": "DOGE",
+"flag": "coin:DOGE",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "ADA-USD",
+"name": "Cardano",
+"tick": "ADA",
+"flag": "coin:ADA",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "TRX-USD",
+"name": "TRON",
+"tick": "TRX",
+"flag": "coin:TRX",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "AVAX-USD",
+"name": "Avalanche",
+"tick": "AVAX",
+"flag": "coin:AVAX",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "LINK-USD",
+"name": "Chainlink",
+"tick": "LINK",
+"flag": "coin:LINK",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "SUI20947-USD",
+"name": "Sui",
+"tick": "SUI",
+"flag": "coin:SUI",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "XLM-USD",
+"name": "Stellar",
+"tick": "XLM",
+"flag": "coin:XLM",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "HBAR-USD",
+"name": "Hedera",
+"tick": "HBAR",
+"flag": "coin:HBAR",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "DOT-USD",
+"name": "Polkadot",
+"tick": "DOT",
+"flag": "coin:DOT",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "LTC-USD",
+"name": "Litecoin",
+"tick": "LTC",
+"flag": "coin:LTC",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "BCH-USD",
+"name": "Bitcoin Cash",
+"tick": "BCH",
+"flag": "coin:BCH",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "UNI7083-USD",
+"name": "Uniswap",
+"tick": "UNI",
+"flag": "coin:UNI",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "NEAR-USD",
+"name": "NEAR Protocol",
+"tick": "NEAR",
+"flag": "coin:NEAR",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "APT21794-USD",
+"name": "Aptos",
+"tick": "APT",
+"flag": "coin:APT",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "ICP-USD",
+"name": "Internet Computer",
+"tick": "ICP",
+"flag": "coin:ICP",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "AAVE-USD",
+"name": "Aave",
+"tick": "AAVE",
+"flag": "coin:AAVE",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "RENDER-USD",
+"name": "Render",
+"tick": "RENDER",
+"flag": "coin:RENDER",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "FET-USD",
+"name": "ASI Alliance",
+"tick": "FET",
+"flag": "coin:FET",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "TAO22974-USD",
+"name": "Bittensor",
+"tick": "TAO",
+"flag": "coin:TAO",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "ARB11841-USD",
+"name": "Arbitrum",
+"tick": "ARB",
+"flag": "coin:ARB",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "OP-USD",
+"name": "Optimism",
+"tick": "OP",
+"flag": "coin:OP",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "POL28321-USD",
+"name": "Polygon",
+"tick": "POL",
+"flag": "coin:POL",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "ATOM-USD",
+"name": "Cosmos",
+"tick": "ATOM",
+"flag": "coin:ATOM",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "FIL-USD",
+"name": "Filecoin",
+"tick": "FIL",
+"flag": "coin:FIL",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "VET-USD",
+"name": "VeChain",
+"tick": "VET",
+"flag": "coin:VET",
+"cur": "USD",
+"p": 8
+},
+{
+"sym": "ALGO-USD",
+"name": "Algorand",
+"tick": "ALGO",
+"flag": "coin:ALGO",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "INJ-USD",
+"name": "Injective",
+"tick": "INJ",
+"flag": "coin:INJ",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "STX4847-USD",
+"name": "Stacks",
+"tick": "STX",
+"flag": "coin:STX",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "IMX10603-USD",
+"name": "Immutable",
+"tick": "IMX",
+"flag": "coin:IMX",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "MKR-USD",
+"name": "Maker",
+"tick": "MKR",
+"flag": "coin:MKR",
+"cur": "USD",
+"p": 2
+},
+{
+"sym": "LDO-USD",
+"name": "Lido DAO",
+"tick": "LDO",
+"flag": "coin:LDO",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "GRT6719-USD",
+"name": "The Graph",
+"tick": "GRT",
+"flag": "coin:GRT",
+"cur": "USD",
+"p": 7
+},
+{
+"sym": "RUNE-USD",
+"name": "THORChain",
+"tick": "RUNE",
+"flag": "coin:RUNE",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "SEI-USD",
+"name": "Sei",
+"tick": "SEI",
+"flag": "coin:SEI",
+"cur": "USD",
+"p": 7
+},
+{
+"sym": "WIF-USD",
+"name": "dogwifhat",
+"tick": "WIF",
+"flag": "coin:WIF",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "KAS-USD",
+"name": "Kaspa",
+"tick": "KAS",
+"flag": "coin:KAS",
+"cur": "USD",
+"p": 7
+},
+{
+"sym": "ETC-USD",
+"name": "Ethereum Classic",
+"tick": "ETC",
+"flag": "coin:ETC",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "XMR-USD",
+"name": "Monero",
+"tick": "XMR",
+"flag": "coin:XMR",
+"cur": "USD",
+"p": 2
+}
+],
+"fx": [
+{
+"sym": "EURUSD=X",
+"name": "EUR/USD",
+"tick": "EURUSD",
+"flag": "pair:eur-usd",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "JPY=X",
+"name": "USD/JPY",
+"tick": "USDJPY",
+"flag": "pair:usd-jpy",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "GBPUSD=X",
+"name": "GBP/USD",
+"tick": "GBPUSD",
+"flag": "pair:gbp-usd",
+"cur": "USD",
+"p": 4
+},
+{
+"sym": "CHF=X",
+"name": "USD/CHF",
+"tick": "USDCHF",
+"flag": "pair:usd-chf",
+"cur": "CHF",
+"p": 6
+},
+{
+"sym": "AUDUSD=X",
+"name": "AUD/USD",
+"tick": "AUDUSD",
+"flag": "pair:aud-usd",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "CAD=X",
+"name": "USD/CAD",
+"tick": "USDCAD",
+"flag": "pair:usd-cad",
+"cur": "CAD",
+"p": 4
+},
+{
+"sym": "NZDUSD=X",
+"name": "NZD/USD",
+"tick": "NZDUSD",
+"flag": "pair:nzd-usd",
+"cur": "USD",
+"p": 6
+},
+{
+"sym": "EURGBP=X",
+"name": "EUR/GBP",
+"tick": "EURGBP",
+"flag": "pair:eur-gbp",
+"cur": "GBP",
+"p": 6
+},
+{
+"sym": "EURJPY=X",
+"name": "EUR/JPY",
+"tick": "EURJPY",
+"flag": "pair:eur-jpy",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "GBPJPY=X",
+"name": "GBP/JPY",
+"tick": "GBPJPY",
+"flag": "pair:gbp-jpy",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "AUDJPY=X",
+"name": "AUD/JPY",
+"tick": "AUDJPY",
+"flag": "pair:aud-jpy",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "CADJPY=X",
+"name": "CAD/JPY",
+"tick": "CADJPY",
+"flag": "pair:cad-jpy",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "CHFJPY=X",
+"name": "CHF/JPY",
+"tick": "CHFJPY",
+"flag": "pair:chf-jpy",
+"cur": "JPY",
+"p": 2
+},
+{
+"sym": "NZDJPY=X",
+"name": "NZD/JPY",
+"tick": "NZDJPY",
+"flag": "pair:nzd-jpy",
+"cur": "JPY",
+"p": 4
+},
+{
+"sym": "EURAUD=X",
+"name": "EUR/AUD",
+"tick": "EURAUD",
+"flag": "pair:eur-aud",
+"cur": "AUD",
+"p": 4
+},
+{
+"sym": "EURCAD=X",
+"name": "EUR/CAD",
+"tick": "EURCAD",
+"flag": "pair:eur-cad",
+"cur": "CAD",
+"p": 4
+},
+{
+"sym": "EURCHF=X",
+"name": "EUR/CHF",
+"tick": "EURCHF",
+"flag": "pair:eur-chf",
+"cur": "CHF",
+"p": 6
+},
+{
+"sym": "EURNZD=X",
+"name": "EUR/NZD",
+"tick": "EURNZD",
+"flag": "pair:eur-nzd",
+"cur": "NZD",
+"p": 4
+},
+{
+"sym": "GBPAUD=X",
+"name": "GBP/AUD",
+"tick": "GBPAUD",
+"flag": "pair:gbp-aud",
+"cur": "AUD",
+"p": 4
+},
+{
+"sym": "GBPCAD=X",
+"name": "GBP/CAD",
+"tick": "GBPCAD",
+"flag": "pair:gbp-cad",
+"cur": "CAD",
+"p": 4
+},
+{
+"sym": "GBPCHF=X",
+"name": "GBP/CHF",
+"tick": "GBPCHF",
+"flag": "pair:gbp-chf",
+"cur": "CHF",
+"p": 4
+},
+{
+"sym": "GBPNZD=X",
+"name": "GBP/NZD",
+"tick": "GBPNZD",
+"flag": "pair:gbp-nzd",
+"cur": "NZD",
+"p": 4
+},
+{
+"sym": "AUDCAD=X",
+"name": "AUD/CAD",
+"tick": "AUDCAD",
+"flag": "pair:aud-cad",
+"cur": "CAD",
+"p": 4
+},
+{
+"sym": "AUDCHF=X",
+"name": "AUD/CHF",
+"tick": "AUDCHF",
+"flag": "pair:aud-chf",
+"cur": "CHF",
+"p": 6
+},
+{
+"sym": "AUDNZD=X",
+"name": "AUD/NZD",
+"tick": "AUDNZD",
+"flag": "pair:aud-nzd",
+"cur": "NZD",
+"p": 4
+},
+{
+"sym": "CADCHF=X",
+"name": "CAD/CHF",
+"tick": "CADCHF",
+"flag": "pair:cad-chf",
+"cur": "CHF",
+"p": 6
+},
+{
+"sym": "NZDCAD=X",
+"name": "NZD/CAD",
+"tick": "NZDCAD",
+"flag": "pair:nzd-cad",
+"cur": "CAD",
+"p": 6
+},
+{
+"sym": "NZDCHF=X",
+"name": "NZD/CHF",
+"tick": "NZDCHF",
+"flag": "pair:nzd-chf",
+"cur": "CHF",
+"p": 6
+},
+{
+"sym": "IDR=X",
+"name": "USD/IDR",
+"tick": "USDIDR",
+"flag": "pair:usd-idr",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "EURIDR=X",
+"name": "EUR/IDR",
+"tick": "EURIDR",
+"flag": "pair:eur-idr",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "GBPIDR=X",
+"name": "GBP/IDR",
+"tick": "GBPIDR",
+"flag": "pair:gbp-idr",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "JPYIDR=X",
+"name": "JPY/IDR",
+"tick": "JPYIDR",
+"flag": "pair:jpy-idr",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "SGDIDR=X",
+"name": "SGD/IDR",
+"tick": "SGDIDR",
+"flag": "pair:sgd-idr",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "AUDIDR=X",
+"name": "AUD/IDR",
+"tick": "AUDIDR",
+"flag": "pair:aud-idr",
+"cur": "IDR",
+"p": 2
+},
+{
+"sym": "SGD=X",
+"name": "USD/SGD",
+"tick": "USDSGD",
+"flag": "pair:usd-sgd",
+"cur": "SGD",
+"p": 4
+},
+{
+"sym": "HKD=X",
+"name": "USD/HKD",
+"tick": "USDHKD",
+"flag": "pair:usd-hkd",
+"cur": "HKD",
+"p": 4
+},
+{
+"sym": "CNY=X",
+"name": "USD/CNY",
+"tick": "USDCNY",
+"flag": "pair:usd-cny",
+"cur": "CNY",
+"p": 4
+},
+{
+"sym": "KRW=X",
+"name": "USD/KRW",
+"tick": "USDKRW",
+"flag": "pair:usd-krw",
+"cur": "KRW",
+"p": 2
+},
+{
+"sym": "THB=X",
+"name": "USD/THB",
+"tick": "USDTHB",
+"flag": "pair:usd-thb",
+"cur": "THB",
+"p": 4
+},
+{
+"sym": "MYR=X",
+"name": "USD/MYR",
+"tick": "USDMYR",
+"flag": "pair:usd-myr",
+"cur": "MYR",
+"p": 4
+},
+{
+"sym": "INR=X",
+"name": "USD/INR",
+"tick": "USDINR",
+"flag": "pair:usd-inr",
+"cur": "INR",
+"p": 4
+},
+{
+"sym": "MXN=X",
+"name": "USD/MXN",
+"tick": "USDMXN",
+"flag": "pair:usd-mxn",
+"cur": "MXN",
+"p": 4
+},
+{
+"sym": "BRL=X",
+"name": "USD/BRL",
+"tick": "USDBRL",
+"flag": "pair:usd-brl",
+"cur": "BRL",
+"p": 4
+},
+{
+"sym": "ZAR=X",
+"name": "USD/ZAR",
+"tick": "USDZAR",
+"flag": "pair:usd-zar",
+"cur": "ZAR",
+"p": 4
+},
+{
+"sym": "TRY=X",
+"name": "USD/TRY",
+"tick": "USDTRY",
+"flag": "pair:usd-try",
+"cur": "TRY",
+"p": 4
+},
+{
+"sym": "SEK=X",
+"name": "USD/SEK",
+"tick": "USDSEK",
+"flag": "pair:usd-sek",
+"cur": "SEK",
+"p": 4
+},
+{
+"sym": "NOK=X",
+"name": "USD/NOK",
+"tick": "USDNOK",
+"flag": "pair:usd-nok",
+"cur": "NOK",
+"p": 4
+},
+{
+"sym": "PLN=X",
+"name": "USD/PLN",
+"tick": "USDPLN",
+"flag": "pair:usd-pln",
+"cur": "PLN",
+"p": 4
+}
+]
+}

@@ -1,0 +1,32 @@
+{
+ "global": {
+  "total": 47,
+  "ok": 47,
+  "failed": [],
+  "logos": 0
+ },
+ "us": {
+  "total": 101,
+  "ok": 101,
+  "failed": [],
+  "logos": 101
+ },
+ "idx": {
+  "total": 99,
+  "ok": 99,
+  "failed": [],
+  "logos": 99
+ },
+ "crypto": {
+  "total": 98,
+  "ok": 98,
+  "failed": [],
+  "logos": 98
+ },
+ "fx": {
+  "total": 71,
+  "ok": 71,
+  "failed": [],
+  "logos": 0
+ }
+}
