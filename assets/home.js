@@ -46,8 +46,8 @@ Error generating stack: `+o.message+`
 .dp-d{display:block;margin-top:2px;font-size:12.5px;color:var(--desc);line-height:1.35}
 .dp-v{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .dp-pill{font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 8px}
-.dp-bear{color:#dc2626;background:rgba(220,38,38,0.12)}
-.dp-bull{color:#16a34a;background:rgba(22,163,74,0.13)}
+.dp-bear{color:#b91c1c;background:rgba(220,38,38,0.12)}
+.dp-bull{color:#166534;background:rgba(22,163,74,0.13)}
 .dp-net{color:var(--desc);background:rgba(107,114,128,0.14)}
 .dp-bar{display:flex;height:6px;border-radius:999px;overflow:hidden;margin-top:6px;background:var(--linkB)}
 .dp-go{flex:none;font-size:20px;color:var(--acc);font-weight:700}
