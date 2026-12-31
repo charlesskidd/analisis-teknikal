@@ -2,7 +2,7 @@
 <html lang="id">
 <head><link rel="icon" href="/analisis-teknikal/favicon.svg" type="image/svg+xml"><link rel="icon" href="/analisis-teknikal/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/analisis-teknikal/apple-touch-icon.png">
 <meta name="robots" content="noindex, nofollow">
-<meta charset="utf-8">
+<meta charset="utf-8"><script id="initial-theme">(function(){var t="light";try{if(localStorage.getItem("dp-ta-chart-theme")==="dark")t="dark";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chart All-in-One · Saham US</title>
 <meta name="description" content="Chart All-in-One Saham US · Daftar Pustaka · Analisis Teknikal">
@@ -32,7 +32,7 @@
         if (r2.ok) { const j = await r2.json(); W.__TFENC[first.sym] = j.tf || {}; if (j.tz) W.__TFTZ[first.sym] = j.tz; }
       } catch (e) {}
     }
-    await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "../assets/chart-" + M + ".js"; s.onload = ok; s.onerror = bad; document.body.appendChild(s); });
+    await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "../assets/chart-" + M + ".js?v=light1"; s.onload = ok; s.onerror = bad; document.body.appendChild(s); });
   } catch (e) {
     document.getElementById("root").innerHTML = '<div id="loading">Gagal memuat data: ' + String(e) + ' · <a href="../index.html">Beranda</a></div>';
   }

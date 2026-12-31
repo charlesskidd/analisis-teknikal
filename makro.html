@@ -2,7 +2,7 @@
 <html lang="id">
 <head><link rel="icon" href="/analisis-teknikal/favicon.svg" type="image/svg+xml"><link rel="icon" href="/analisis-teknikal/favicon-32x32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/analisis-teknikal/apple-touch-icon.png">
 <meta name="robots" content="noindex, nofollow">
-<meta charset="utf-8">
+<meta charset="utf-8"><script id="initial-theme">(function(){var t="light";try{if(localStorage.getItem("dp-ta-chart-theme")==="dark")t="dark";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dashboard Makro & Rotasi Sektor · Daftar Pustaka · Analisis Teknikal</title>
 <meta name="description" content="Dashboard Makro & Rotasi Sektor · Daftar Pustaka · Analisis Teknikal">
@@ -17,7 +17,7 @@
     const res = await fetch("data/pages/makro.json", { cache: "no-cache" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     window.__PAGE_DATA = await res.json();
-    await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "assets/makro.js"; s.onload = ok; s.onerror = bad; document.body.appendChild(s); });
+    await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "assets/makro.js?v=light1"; s.onload = ok; s.onerror = bad; document.body.appendChild(s); });
   } catch (e) {
     document.getElementById("root").innerHTML = '<div id="loading">Gagal memuat data: ' + String(e) + ' · <a href="index.html">Beranda</a></div>';
   }
