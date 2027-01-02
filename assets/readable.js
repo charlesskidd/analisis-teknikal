@@ -135,6 +135,108 @@ var prose=new Map(),timer=null;
   }
 
 
+
+var taMap=new WeakMap();
+var taBase=(function(){var i=location.pathname.indexOf('/analisis-teknikal/');return i>=0?location.origin+location.pathname.slice(0,i)+'/analisis-teknikal/':location.origin+'/';})();
+function taPublic(u){
+ var x=new URL(u,location.href);
+ if(x.origin===location.origin){
+  var b=new URL(taBase);
+  if(x.pathname.indexOf(b.pathname)===0)return 'https://charlesskidd.github.io/analisis-teknikal/'+x.pathname.slice(b.pathname.length)+x.search+x.hash;
+ }
+ return x.href;
+}
+function taChart(m){return taPublic(taBase+'chart/'+(m||'idx')+'.html');}
+function taMarket(el){
+ var t=clean((el.querySelector('.mkt')||{}).textContent||'');
+ if(/Indeks/i.test(t))return 'global';
+ if(/Kripto/i.test(t))return 'crypto';
+ if(/Forex/i.test(t))return 'fx';
+ if(/US/i.test(t))return 'us';
+ if(/IDX/i.test(t))return 'idx';
+ return 'idx';
+}
+var removeChild=Node.prototype.removeChild,insertBefore=Node.prototype.insertBefore,replaceChild=Node.prototype.replaceChild;
+function taWrapper(parent,node){var w=node&&taMap.get(node);return w&&w.parentNode===parent?w:null;}
+Node.prototype.removeChild=function(child){
+ var w=taWrapper(this,child);
+ if(w){removeChild.call(this,w);removeChild.call(w,child);taMap.delete(child);return child;}
+ return removeChild.call(this,child);
+};
+Node.prototype.insertBefore=function(node,ref){return insertBefore.call(this,node,taWrapper(this,ref)||ref);};
+Node.prototype.replaceChild=function(node,old){
+ var w=taWrapper(this,old);
+ if(w){this.insertBefore(node,old);this.removeChild(old);return old;}
+ return replaceChild.call(this,node,old);
+};
+
+var taToastTimer;
+function taToast(msg){
+ var t=document.getElementById('rd-toast');
+ if(!t){t=document.createElement('div');t.id='rd-toast';t.setAttribute('role','status');document.body.appendChild(t);}
+ t.textContent=msg;t.hidden=false;clearTimeout(taToastTimer);
+ taToastTimer=setTimeout(function(){t.hidden=true;},2000);
+}
+async function taCopy(url){
+ try{await navigator.clipboard.writeText(url);taToast('Tautan disalin');return;}catch(e){}
+ var ta=document.createElement('textarea');ta.value=url;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();
+ var ok=false;try{ok=document.execCommand('copy');}catch(e){}ta.remove();
+ taToast(ok?'Tautan disalin':'Gagal menyalin tautan');
+}
+function taActions(host,url,inside){
+ var existing=inside?Array.prototype.find.call(host.children,function(c){return c.classList.contains('rd-actions');}):
+   (host.nextElementSibling&&host.nextElementSibling.classList.contains('rd-actions')?host.nextElementSibling:null);
+ if(existing){
+  existing.dataset.url=url;existing.querySelector('a').href=url;return existing;
+ }
+ var box=document.createElement('div');box.className='rd-actions';box.dataset.url=url;
+ var a=document.createElement('a');a.className='rd-read';a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Baca';
+ var b=document.createElement('button');b.type='button';b.textContent='Salin Tautan';
+ b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();taCopy(box.dataset.url);});
+ a.addEventListener('click',function(e){e.stopPropagation();});
+ box.append(a,b);
+ if(inside)host.appendChild(box);
+ else if(host.parentNode)host.parentNode.insertBefore(box,host.nextSibling);
+ return box;
+}
+function taEnhance(){
+ var root=document.getElementById('root');if(!root)return;
+ document.querySelectorAll('a.sb-card').forEach(function(card){
+  var w=taMap.get(card);
+  if(!w){
+   w=document.createElement('div');w.className='rd-cardwrap';
+   card.parentNode.insertBefore(w,card);w.appendChild(card);taMap.set(card,w);
+  }
+  taActions(w,taPublic(card.href),true);
+ });
+ document.querySelectorAll('.wl-card,.wl-li').forEach(function(card){
+  var link=card.querySelector('a.wl-link');
+  var url=link?taPublic(link.href):taChart(taMarket(card));
+  if(link)link.classList.add('rd-hidden');
+  taActions(card,url,true);
+ });
+
+ document.querySelectorAll('.sr-row').forEach(function(row){taActions(row,taChart(taMarket(row)),true);});
+ var km=/kesimpulan-(idx|us|crypto|fx|global)\.html/.exec(location.pathname);
+ if(km)document.querySelectorAll('.km-detail').forEach(function(d){taActions(d,taChart(km[1]),true);});
+
+ document.querySelectorAll('.mo-card').forEach(function(card,i){
+  var link=Array.prototype.find.call(card.querySelectorAll('a[href]'),function(a){return !a.closest('.rd-actions');});
+  var url=link?taPublic(link.href):taPublic(location.href);
+  taActions(card,url,true);
+ });
+
+ var page=location.pathname;
+ if(/\/(chart|dashboard)\/[^/]+\.html$/.test(page)){
+  var h=Array.prototype.find.call(root.querySelectorAll('h1,h2'),function(x){return x.getClientRects().length>0;});
+  if(h){
+   var target=h.nextElementSibling&&h.nextElementSibling.classList.contains('rd-prose')?h.nextElementSibling:h;
+   // Hindari elemen yang tidak boleh berisi tindakan.
+   taActions(target,taPublic(location.href),false);
+  }
+ }
+}
+
 function scan(){
  timer=null;
  prose.forEach(function(st,el){if(!el.isConnected){st.out.remove();prose.delete(el);}});
@@ -153,6 +255,7 @@ function scan(){
  });
  // Poin alasan pada analisis berupa daftar; pertahankan struktur daftarnya.
  document.querySelectorAll('#root ul[class*="reason"] > li').forEach(function(li){li.classList.add('rd-list');});
+  taEnhance();
 }
 function schedule(){if(!timer)timer=setTimeout(scan,120);}
 function start(){
